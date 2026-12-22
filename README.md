@@ -315,35 +315,6 @@ Configure the Firebase services required by the application using your own Fireb
 
 ---
 
-## 🔬 Limitations and Future Improvements
-
-Although FungiX demonstrates the integration of image recognition and morphological classification into a mobile application, several limitations remain.
-
-### Current Limitations
-
-- The morphological evaluation dataset contains only 54 evaluation specimens.
-- The dataset covers nine mushroom species.
-- Image quality, lighting, backgrounds, and environmental conditions may influence predictions.
-- Manual morphological feature entry may introduce user errors.
-- The fixed fusion approach did not improve overall accuracy in the reported evaluation.
-- Generalization to unseen species and geographical locations has not been established.
-- MobileNet screening performance requires broader evaluation using diverse non-mushroom images and visually ambiguous examples.
-- The current evaluation does not establish the application as a food-safety tool.
-
-### Future Improvements
-
-- Expand the dataset with more verified Sri Lankan mushroom specimens.
-- Include additional species and diverse natural environments.
-- Improve specimen-level dataset separation and independent evaluation.
-- Investigate alternative fusion strategies and probability-calibration approaches.
-- Improve morphological feature guidance for non-expert users.
-- Evaluate MobileNet screening using diverse non-mushroom categories and challenging images.
-- Evaluate model performance under real-world field conditions.
-- Conduct further usability and public mycological literacy evaluations.
-
-
----
-
 ## 📄 License and Dataset Information
 
 This repository is provided for research, educational, and portfolio purposes.
