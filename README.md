@@ -244,52 +244,6 @@ FungiX follows a client-server architecture that separates the mobile interface 
 
 ---
 
-## 📂 Project Structure
-
-The repository is organized into the following main components:
-
-```text
-Fungix_SriLankan_Wild_Mushroom_detecting_AI_Application/
-│
-├── ViT/                         # Vision Transformer model
-│
-├── XG_Boost/                    # XGBoost classification model
-│
-├── backend/                     # Backend services
-│
-├── app/                         # Mobile application screens
-│
-├── assets/                      # Images and application assets
-│   └── morphology/              # Morphological research data
-│
-├── components/                  # Reusable UI components
-│
-├── constants/                   # Application constants
-│
-├── functions/                   # Firebase functions
-│
-├── hooks/                       # Custom application hooks
-│
-├── lib/                         # Supporting libraries
-│
-├── services/                    # Application services
-│
-├── utils/                       # Utility functions
-│
-├── multimodal_mushroom.py       # Multimodal classification
-├── fusion_test.py               # Fusion testing
-├── test_fusion_local.py         # Local fusion testing
-├── test_vit_only.py             # ViT-only testing
-│
-├── firebaseConfig.ts            # Firebase client configuration
-├── package.json                 # Mobile dependencies
-├── requirements.txt             # Python dependencies
-├── app.json                     # Expo configuration
-└── README.md
-```
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
